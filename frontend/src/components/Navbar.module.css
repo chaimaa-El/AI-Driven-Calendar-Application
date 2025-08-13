@@ -1,0 +1,71 @@
+/* Navbar.module.css */
+
+.navbar {
+    background-color: #333; /* Dark background */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between; /* Space out brand and nav items */
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky; /* Make it stick to the top */
+    top: 0;
+    z-index: 1000; /* Ensure it's above other content */
+}
+
+.navbarBrand a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbarNav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem; /* Space between nav items */
+}
+
+.navItem {
+    font-size: 1rem;
+}
+
+.navLink,
+.navLinkButton {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    cursor: pointer; /* Indicate it's clickable */
+    background: none; /* For buttons */
+    border: none; /* For buttons */
+}
+
+.navLink:hover,
+.navLinkButton:hover {
+    background-color: #555; /* Lighter background on hover */
+}
+
+/* Specific style for the logout button to make it look like a link */
+.navLinkButton {
+    font-family: inherit; /* Ensure font matches links */
+    font-size: inherit; /* Ensure font size matches links */
+}
+
+/* Optional: Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .navbarNav {
+        margin-top: 1rem;
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+}

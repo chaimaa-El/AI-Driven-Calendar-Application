@@ -1,0 +1,168 @@
+/* frontend/src/components/CalendarComponent.module.css */
+
+/* Overall Page Container */
+.calendar-container {
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7f6;
+  min-height: 100vh;
+}
+
+/* Header Section (Calendar Title and Logout Button) */
+.calendar-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.calendar-header {
+  color: #333;
+  font-size: 2.2em;
+  margin: 0;
+}
+
+.logout-button {
+  padding: 10px 15px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+}
+
+/* Loading and Error Messages */
+.loading-message, .error-message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+
+.loading-message {
+  color: #007bff;
+}
+
+.error-message {
+  color: #dc3545;
+}
+
+/* Calendar Wrapper */
+.calendar-wrapper {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+/* Styles for react-big-calendar overrides */
+.rbc-calendar {
+  font-family: 'Arial', sans-serif;
+}
+
+/* Custom event styling (used by CustomCalendarEvent.tsx) */
+.calendarEvent {
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.85em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background-color: #007bff; /* Default event color */
+  color: white;
+  height: 100%; /* Ensure it fills the slot */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.calendarEvent strong {
+  display: block;
+  font-size: 0.9em;
+}
+
+.ownerInfo {
+  font-size: 0.75em;
+  opacity: 0.8;
+  display: block;
+}
+
+.eventTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 3px;
+}
+
+.eventTagBadge {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: inherit; /* Inherit text color from parent event */
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 0.7em;
+  opacity: 0.9;
+}
+
+.recurrenceInfo {
+  font-size: 0.7em;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+/* Adjustments for different calendar views */
+.rbc-month-view .rbc-event {
+  /* Specific styles for month view events if needed */
+}
+
+.rbc-day-view .rbc-event,
+.rbc-week-view .rbc-event,
+.rbc-agenda-view .rbc-event { /* Added agenda view */
+  /* Specific styles for day/week/agenda view events if needed */
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .calendar-container {
+    padding: 10px;
+  }
+
+  .calendar-header-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .calendar-header {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+
+  .logout-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .calendar-wrapper {
+    padding: 5px;
+  }
+
+  .calendarEvent {
+    font-size: 0.75em;
+    padding: 1px 3px;
+  }
+
+  .eventTags {
+    display: none; /* Hide tags on very small screens to save space */
+  }
+
+  .recurrenceInfo {
+    display: none; /* Hide recurrence info on very small screens */
+  }
+}

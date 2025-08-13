@@ -1,0 +1,49 @@
+# Gitignore for a full-stack project (Java Spring Boot Backend, React Vite Frontend)
+
+# Java / Backend
+/backend/target/
+/backend/build/
+/backend/.gradle/
+/backend/.project
+/backend/.classpath
+/backend/.settings/
+/backend/*.iml
+/backend/.idea/         # IntelliJ IDEA project files (common for Java)
+/backend/*.ipr
+/backend/*.iws
+/backend/out/
+
+# Node.js / Frontend
+/frontend/node_modules/
+/frontend/dist/         # Vite's build output for production
+/frontend/.vite/        # Vite cache directory
+/frontend/coverage/     # Test coverage reports
+
+# VS Code
+.vscode/                # VS Code workspace settings (can be useful to commit, but often ignored)
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+*.iml
+*.class
+*.log
+
+# OS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/

@@ -1,0 +1,78 @@
+.landingPageContainer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff; /* White background */
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08); /* Softer shadow */
+    max-width: 450px; /* Slightly wider */
+    width: 100%; /* Ensure it takes full width on small screens */
+    margin: auto; /* Center it */
+}
+
+.landingPageTitle {
+    color: #2c3e50; /* Darker title */
+    margin-bottom: 35px;
+    font-size: 2.2em; /* Larger title */
+    font-weight: 600;
+}
+
+.buttonGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* More space between buttons */
+}
+
+.linkButton {
+    padding: 15px 30px; /* Larger buttons */
+    text-decoration: none;
+    border-radius: 8px; /* Softer corners */
+    font-size: 1.2em;
+    font-weight: bold;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Button shadow */
+}
+
+.linkButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Lift on hover */
+}
+
+.loginButton {
+    background-color: #007bff;
+}
+
+.loginButton:hover {
+    background-color: #0056b3;
+}
+
+.registerButton {
+    background-color: #28a745;
+}
+
+.registerButton:hover {
+    background-color: #218838;
+}
+
+.tagline {
+    margin-top: 35px;
+    font-size: 1em;
+    color: #7f8c8d; /* Lighter grey for tagline */
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .landingPageContainer {
+        padding: 15px;
+        margin: 50px 20px;
+    }
+
+    .landingPageTitle {
+        font-size: 1.8em;
+    }
+
+    .linkButton {
+        padding: 12px 20px;
+        font-size: 1em;
+    }
+}

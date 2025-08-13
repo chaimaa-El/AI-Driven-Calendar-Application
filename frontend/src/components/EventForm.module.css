@@ -1,0 +1,265 @@
+.eventFormContainer {
+    padding: 30px;
+    background-color: #fcfcfc; /* Lighter background than main container */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    margin-top: 30px;
+    border: 1px solid #e0e0e0;
+}
+
+.eventFormContainer h3 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    font-weight: 600;
+    text-align: center;
+}
+
+.formGroup {
+    margin-bottom: 20px;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+.formGroup input[type="text"],
+.formGroup input[type="datetime-local"],
+.formGroup textarea {
+    width: calc(100% - 20px); /* Account for padding */
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.formError {
+    color: #dc3545;
+    margin-top: -10px; /* Adjust spacing */
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    text-align: center;
+    background-color: #f8d7da;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+}
+
+.formButtons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px; /* Space between buttons */
+    margin-top: 25px;
+}
+
+.submitButton {
+    background-color: #28a745;
+    color: white;
+}
+
+.submitButton:hover {
+    background-color: #218838;
+}
+
+.cancelButton {
+    background-color: #6c757d;
+    color: white;
+}
+
+.cancelButton:hover {
+    background-color: #5a6268;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .eventFormContainer {
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .eventFormContainer h3 {
+        font-size: 1.5em;
+    }
+
+    .formButtons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .formButtons button {
+        width: 100%;
+    }
+}
+
+/* src/components/EventForm.module.css - Add or adjust these styles */
+
+.formContainer {
+  /* existing styles */
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Spacing between form groups */
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.formGroup label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.formGroup input[type="text"],
+.formGroup input[type="number"],
+.formGroup textarea,
+.selectInput,
+.datePickerInput {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 100%; /* Make inputs fill their container */
+  box-sizing: border-box; /* Include padding/border in width */
+}
+
+/* Style for react-datepicker input */
+.datePickerInput {
+  /* Apply general input styles */
+}
+
+/* Tags input specific styles */
+.tagsInputContainer {
+  display: flex;
+  gap: 5px;
+}
+
+.tagInput {
+  flex-grow: 1;
+}
+
+.addTagButton {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addTagButton:hover {
+  background-color: #0056b3;
+}
+
+.tagsDisplay {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.tagItem {
+  background-color: #e0e0e0;
+  padding: 5px 10px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9em;
+}
+
+.removeTagButton {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.removeTagButton:hover {
+  color: #333;
+}
+
+/* Recurrence specific styles */
+.selectInput {
+  /* Specific select styles if needed */
+}
+
+.numberInput {
+  width: auto; /* Allow number input to be smaller */
+}
+
+.frequencyUnit {
+  margin-left: 8px;
+  align-self: center; /* Align with input */
+  font-size: 0.9em;
+  color: #555;
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  margin: 0; /* Reset default margin */
+  transform: scale(1.2); /* Make checkbox slightly larger */
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: flex-end; /* Align buttons to the right */
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.submitButton,
+.cancelButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.submitButton {
+  background-color: #28a745;
+  color: white;
+}
+
+.submitButton:hover {
+  background-color: #218838;
+}
+
+.cancelButton {
+  background-color: #dc3545;
+  color: white;
+}
+
+.cancelButton:hover {
+  background-color: #c82333;
+}
+

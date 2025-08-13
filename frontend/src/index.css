@@ -1,0 +1,67 @@
+/* Basic CSS Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f7f6; /* Light grey background */
+  min-height: 100vh; /* Ensure body takes full viewport height */
+  display: flex; /* For centering content vertically if needed */
+  flex-direction: column;
+}
+
+#root {
+  flex-grow: 1; /* Allow #root to expand and fill available space */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: Improve default link appearance */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Optional: Improve default button appearance */
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 1em;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="datetime-local"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1em;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
